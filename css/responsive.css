@@ -1,0 +1,247 @@
+@media screen and (max-width: 1200px) {
+    .hero-title {
+        font-size: 6rem;
+    }
+}
+
+@media screen and (max-width: 1127px) {
+    .lipstick-heading {
+        font-size: 4.5rem;
+    }
+}
+
+@media screen and (max-width: 1087px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .img-box img {
+        max-height: 340px;
+    }
+
+    .feature-card .btn {
+        padding: 10px 43px;
+    }
+
+    .lipstick-heading {
+        font-size: 4rem;
+    }
+
+    .bottomsection-vip-heading {
+        font-size: 4rem;
+    }
+
+    .kit-title {
+        font-size: 1.4em;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .custom-navbar .container-fluid {
+        padding-top: 15px;
+    }
+
+    .bottomsection-vip-heading {
+        font-size: 3.5rem;
+    }
+}
+
+@media screen and (max-width: 880px) {
+    .hero-section {
+        background-color: #fff;
+        margin-top: 130px;
+    }
+
+    .lipstick-heading {
+        font-size: 3rem;
+    }
+
+    .kit-title {
+        font-size: 1.4em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-section {
+        background-color: #fff;
+        margin-top: 150px;
+    }
+
+    .lipstick-heading {
+        font-size: 3rem;
+    }
+
+    .hero-desc {
+        font-size: 1rem;
+
+        line-height: 1.3rem;
+    }
+
+    .bottomsection-vip-heading {
+        font-size: 2.9rem;
+    }
+
+    .kit-title {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 748px) {
+    .hero-title {
+        font-size: 3rem !important;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .feature-card .btn {
+        padding: 10px 20px;
+    }
+
+    .plump-desc {
+        max-width: 550px;
+    }
+
+    .kit-title {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .hero-title {
+        font-size: 2rem !important;
+    }
+
+    .feature-card .btn {
+        padding: 10px 20px;
+    }
+
+    .plump-desc {
+        max-width: 550px;
+    }
+
+    .lipstick-wrapper {
+        margin-top: 0;
+    }
+}
+
+@media screen and (max-width: 579px) {
+    .hero-title {
+        font-size: 2rem !important;
+    }
+
+    .social-header {
+        font-size: 1.8em;
+    }
+
+    .arrow-group {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 577px) {
+    .hero-section {
+        background-color: #fff;
+        margin-top: 150px;
+        text-align: center;
+    }
+
+    .hero-title {
+        font-size: 4rem !important;
+    }
+
+    .social-header {
+        font-size: 1.8em;
+    }
+}
+
+@media screen and (max-width: 481px) {
+    .social-header {
+        font-size: 1.8em;
+    }
+
+    .plump-title {
+        font-size: 3.4rem;
+    }
+
+    .plump-desc {
+        max-width: 362px;
+    }
+}
+
+@media screen and (max-width: 386px) {
+    .hero-title {
+        font-size: 3rem !important;
+    }
+
+    .social-header {
+        font-size: 1.5rem;
+    }
+
+    .custom-navbar .container-fluid {
+        justify-content: end;
+        gap: 0px;
+    }
+
+    .plump-title {
+        font-size: 3rem;
+    }
+
+    .lipstick-heading {
+        font-size: 2.5rem;
+    }
+
+    .bottomsection-vip-heading {
+        font-size: 2.4rem;
+    }
+
+    .plump-desc {
+        max-width: 362px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .custom-navbar .container-fluid {
+        justify-content: end;
+        gap: 0px;
+    }
+
+    .navbar-brand {
+        width: 60%;
+    }
+
+    .plump-title {
+        font-size: 2rem;
+    }
+
+    .promo-text h2 {
+        font-size: 4rem;
+    }
+
+    .lipstick-heading {
+        font-size: 2rem;
+    }
+
+    .bottomsection-vip-heading {
+        font-size: 2.2rem;
+    }
+
+    .section-header h1 {
+        font-size: 3.1em;
+    }
+
+    .section-title {
+        font-size: 3.1rem;
+    }
+}
+
+@media screen and (max-width: 121px) {
+    .social-header {
+        font-size: 1.5rem;
+    }
+}
